@@ -5,8 +5,10 @@
 I uploaded an HTML and a java script file to this repository. so follow these instruction to implement the Slider into your website:
 
 1. Download the javascript file and Upload it to your server.
+
 2. Then open the Html file in a text editor and change the parts you like.
    * Help is in the form of comments in the HTML file. (in **En** and **Fa**)
+
 3. Lastly copy and paste the entire content of the HTML file into the page that you want to show the slider.
 
 
