@@ -2,9 +2,7 @@
 
 ![sample picture](http://bayanbox.ir/view/8059228076136814689/slider.png)
 
-***the HTML and Css** part are provided below you just change the specs and fill in the blanks.
-
-***the java script file** (js-image-slider.js) , I uploaded to this repository. so follow these instruction to implement the Slider into your website:
+I uploaded an HTML and a java script file to this repository. so follow these instruction to implement the Slider into your website:
 
 1. Download the javascript file and Upload it to your server.
 
