@@ -1,1 +1,1 @@
-# you can see the sample at http://techlist.blog.ir
+# you can see a sample at http://techlist.blog.ir
