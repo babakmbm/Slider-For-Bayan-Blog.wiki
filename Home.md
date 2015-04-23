@@ -12,11 +12,11 @@ I uploaded an HTML and a java script file to this repository. so follow these in
 3. Lastly copy and paste the entire content of the HTML file into the page that you want to show the slider.
 
 
-Note 1: you can fix the html code to receive the links Dynamically.
+**Note 1:** you can fix the html code to receive the links Dynamically.
 
-Note 2: you can separate the HTML and CSS parts of the slider.html  
+**Note 2:** you can separate the HTML and CSS parts of the slider.html  
 
-Note 3: for bayan blog users: if you want the Slider to only show up on the first page of your blog, you can put the HTML Contents between these two tags:
+**Note 3: **for bayan blog users: if you want the Slider to only show up on the first page of your blog, you can put the HTML Contents between these two tags:
 
 `<check:if index_selected>`
 `.`
