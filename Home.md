@@ -16,7 +16,7 @@ I uploaded an HTML and a java script file to this repository. so follow these in
 
 **Note 2:** you can separate the HTML and CSS parts of the slider.html  
 
-**Note 3: **for bayan blog users: if you want the Slider to only show up on the first page of your blog, you can put the HTML Contents between these two tags:
+**Note 3:** for bayan blog users: if you want the Slider to only show up on the first page of your blog, you can put the HTML Contents between these two tags:
 
 `<check:if index_selected>`
 `.`
